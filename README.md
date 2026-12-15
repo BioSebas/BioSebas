@@ -1,12 +1,6 @@
 
 <h1 align="center">Sebastián González Rodríguez</h1>
 
-<h3 align="center">Bioinformatics Researcher</h3>
-
-<p align="center">
-  <i>Decoding biology through data.</i>
-</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastiangonzalezrodriguez">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -14,6 +8,10 @@
   <a href="https://orcid.org/0009-0000-3752-9846">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
   </a>
+</p>
+
+<p align="center">
+  <img src="./biosebas_banner.svg" alt="BioSebas | From Biology to Scientific Discovery" width="85%">
 </p>
 
 ---
